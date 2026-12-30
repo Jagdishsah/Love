@@ -1,104 +1,43 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Radio दुई · Jagdish Sah for one listener</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#faf3e6;color:#511b24;font:19px/1.55 Georgia,serif}main,header,footer{width:min(1120px,89%);margin:auto}header,nav,footer,.actions{display:flex;align-items:center;justify-content:space-between;gap:2em}header,footer{padding:24px 0;border-bottom:1px solid #ccb49e}a{color:inherit;text-decoration:none}nav a:hover,footer a:hover{text-decoration:underline}small,nav,button,.cta,summary{font:600 11px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.17em}small{color:#974432}.brand{font:italic bold 29px Georgia}.brand i{color:#ac3139;font-size:19px}
-.hero,section{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:62px 0}.hero{min-height:77vh}h1,h2,h3{font-weight:400;margin:0;letter-spacing:-.055em}h1{font-size:clamp(88px,10vw,152px);line-height:.89;margin:30px 0}em{color:#a12a36}p{max-width:420px}button,.cta{cursor:pointer;color:inherit;border:none;background:none;padding:15px 0}.cta{background:#902333;color:white;border-radius:40px;padding:17px 25px}.cta:hover{background:#651727}.actions{justify-content:flex-start;margin-top:32px;gap:22px;flex-wrap:wrap}button{border-bottom:1px solid}.art{width:100%;display:block;max-height:640px}.moon{cursor:pointer}.moon:hover,.moon:focus{filter:drop-shadow(0 0 10px #ffe19e)}
-section{border-top:1px solid #ccb49e;align-items:start;padding:85px 0}h2{font-size:clamp(52px,6vw,86px);line-height:1;margin:15px 0 28px}h3{font-size:30px;line-height:1.2}article,.work{display:block;border-bottom:1px solid #d8c3aa;padding:20px 0}article:first-child,.work:first-child{padding-top:0}article p,.work p{font-size:17px;margin:8px 0;color:#684541}.work:hover h3{color:#aa2538}.work span{float:right;font-size:22px}details{text-align:center;background:#661d2a;color:#fff0d6;padding:60px 6%;margin-bottom:36px;border-radius:120px 120px 0 0}summary{cursor:pointer}details p,dialog p{margin:26px auto;font-size:clamp(19px,2.3vw,29px);font-style:italic}dialog{background:#fff6e6;border:5px double #a57749;text-align:center;color:inherit;width:min(92%,520px);padding:36px 18px}dialog::backdrop{background:#310e19aa}footer{font-size:16px;border:0}
-@media(max-width:760px){nav{gap:13px;font-size:9px}header{gap:8px;padding:16px 0}.hero,section{grid-template-columns:1fr;gap:34px;padding:44px 0}.actions{gap:14px}.cta,button{font-size:10px}.art{max-height:480px}h1{font-size:25vw}body{font-size:17px}}
-@page{size:A4;margin:10mm}@media print{main,header{width:100%}body{line-height:1.25}nav,.actions,dialog,footer,summary{display:none}body,article p,.work p{font-size:11pt}header,section,.hero,details{min-height:0;padding:12px 0;break-inside:avoid}h1{font-size:62pt;margin:10px 0}h2{font-size:32pt}h3{font-size:16pt}article,.work{padding:5px 0}.art{height:235px}details{background:white;color:#511b24}details p{font-size:11pt;margin:6px}}
-</style>
-<style>
-@media screen{
-body{background:#101d20;color:#fff0d2}header,footer,section,article,.work{border-color:#ffffff30}small,em,.brand i,.work:hover h3{color:#ffae77}article p,.work p{color:#cfcdc1}.hero{grid-template-columns:42% 54%;gap:4%;min-height:80svh}h1{font-size:clamp(70px,7.7vw,122px);line-height:.98}header{padding:21px 0}.brand{font-size:24px}.cta{background:#ffb47c;color:#221613}.cta:hover{background:#ffe2b8}details{background:#552432}dialog small{color:#852b29}
-body{background-image:radial-gradient(ellipse 55% 650px at 77% 350px,#4a4435,transparent),linear-gradient(#15292c,#0e191f 1200px)}
-#studio{text-align:center;min-width:0}.case{padding:4%;background:repeating-linear-gradient(3deg,#501f111f 0 1px,transparent 2px 5px),linear-gradient(120deg,#a75b35,#572718 45%,#a65c33 86%,#492014);border-radius:28px;box-shadow:inset 1px 3px 4px #ffca84aa,inset -2px -5px 6px #291008,0 24px 40px #05080899;transform:rotate(-2deg);margin:26px 0 45px}
-.face{background:#232424;border:3px ridge #d0a675;border-radius:16px;padding:5%;box-shadow:0 1px 7px #150e08}
-.scale{background:repeating-linear-gradient(90deg,#542609 0 1px,transparent 1px 2.5%) center bottom/100% 17px no-repeat,linear-gradient(#cf7d3c,#ffda84 50%,#eda753);color:#351703;border:5px solid #100f0d;border-radius:9px;padding:12px 0 21px;box-shadow:inset 0 0 16px #712500,0 0 22px #fa812626;position:relative}
-.freq{display:flex;justify-content:space-around;font:bold clamp(11px,1.35vw,18px) monospace}
-#needle{position:absolute;top:0;bottom:0;width:3px;background:#b6210a;box-shadow:1px 0 3px #260e09;left:10%;transition:left .5s}
-#tune{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}.scale:focus-within{outline:2px solid white}
-.controls{display:flex;align-items:center;gap:5%;margin:6% 0 3%}.grill{flex:1;align-self:stretch;border-radius:8px;background:radial-gradient(#100f0c 42%,transparent 48%) 0 0/6px 6px,linear-gradient(110deg,#997753,#493e30);box-shadow:inset 0 3px 9px #0b0804}
-.dial{width:23%;aspect-ratio:1;border-radius:50%;padding:0;border:5px double #55412c;background:conic-gradient(#a08057,#ffe4a6,#916e45,#fff2c8,#b18c60,#ffdb94,#a08057);box-shadow:0 6px 9px #070605,0 0 0 3px #171411;position:relative;transition:transform .55s;transform:rotate(var(--turn,-120deg))}
-.dial:before{content:'';position:absolute;top:4%;left:48%;width:4%;height:22%;background:#632519}
-.keys{display:flex;gap:2%;margin-top:6%}.keys button{flex:1;min-width:0;background:linear-gradient(#ffe4b3,#c5a073);color:#352316;border:0;box-shadow:0 5px #785439,0 8px 5px #000;border-radius:4px;font-size:14px;padding:9px 0}.keys [aria-pressed=true]{background:#ed7950;transform:translateY(4px);box-shadow:0 1px #77381e}
-#air{display:flex;align-items:center;justify-content:space-between}#air:before{content:'';width:9px;height:9px;border-radius:50%;background:#ff7542;box-shadow:0 0 14px #ff6f35}#air span{margin-right:auto;margin-left:10px}
-#poem{white-space:pre-line;font-size:clamp(18px,2vw,26px);line-height:1.5;margin:22px auto;max-width:600px}
-#broadcast{padding:65px 0;text-align:center;border-top:1px solid #ad916766;background:radial-gradient(ellipse at center,#283939,transparent 70%)}#broadcast button{margin:0 12px}#broadcast h2{font-style:italic}#broadcast small{letter-spacing:.24em}
-#studio p{margin:auto;font-style:italic;color:#e2c9a5;font-size:16px}
-#signal{display:flex;gap:4px;height:40px;justify-content:center;align-items:center;margin-bottom:30px}#signal i{width:2px;background:#ffb47c;animation:pulse 1.4s ease-in-out infinite alternate}
-@keyframes pulse{to{transform:scaleY(.25)}}
-@media(max-width:850px){.hero{grid-template-columns:1fr;gap:28px}.case{max-width:540px;margin:15px auto 34px}h1{font-size:min(17vw,105px)}nav{gap:10px;font-size:9px;letter-spacing:.08em}.brand{font-size:19px}.hero{padding:42px 0}#air{font-size:9px}.actions{margin-top:18px}#broadcast button{letter-spacing:.09em}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-}
-@media print{#studio,#broadcast{display:none}.hero{display:block}h1{font-size:32pt}.hero p{max-width:none}}
-</style>
-<header><a class="brand" style="white-space:nowrap" href="#">Radio <i>दुई</i></a><nav><a href="#broadcast">Poems</a><a href="#cv">Love CV</a><a href="#works">Works</a><a href="#letter">Finale</a></nav></header>
-<main><div class="hero"><div><small>Pokhara &nbsp; / &nbsp; A station for one listener</small>
-<h1>Can you<br><em>hear me?</em></h1>
-<p>My love, I have a terrible habit of saying “Look at the moon” when I mean “Please stay on the phone.”</p>
-<p>Tonight I’ve borrowed five frequencies. On the last one, I finally say it without the moon’s help.</p>
-<div class="actions"><a class="cta" href="#broadcast">Tune in &nbsp; ↓</a><button onclick="openMoon()">After hours ☾</button></div></div>
-<div id="studio"><small id="air"><span>On air · Jagdish Sah</span><time id="clock">Nepal</time></small>
-<div class="case"><div class="face"><div class="scale"><div class="freq"><b>88.1</b><b>92.4</b><b>96.7</b><b>101.0</b><b>105.3</b></div><div id="needle"></div><input id="tune" type="range" min="0" max="4" value="0" aria-label="Choose a poem"></div>
-<div class="controls"><div class="grill"></div><button class="dial" aria-label="Tune to next poem" onclick="selectStation(current+1,true)"></button></div>
-<div class="keys"><button onclick="selectStation(0,true)">I</button><button onclick="selectStation(1,true)">II</button><button onclick="selectStation(2,true)">III</button><button onclick="selectStation(3,true)">IV</button><button onclick="selectStation(4,true)">V</button></div></div></div>
-<p id="caption">Turn the dial or press a key to read a poem.</p></div></div>
-<div id="broadcast"><div id="signal" aria-hidden="true"><i style="height:5px;animation-delay:-0s"></i><i style="height:27.337544356438826px;animation-delay:-0.19s"></i><i style="height:38.680650093625594px;animation-delay:-0.38s"></i><i style="height:33.44629171022591px;animation-delay:-0.5700000000000001s"></i><i style="height:14.210796802467547px;animation-delay:-0.76s"></i><i style="height:19.558210762869134px;animation-delay:-0.95s"></i><i style="height:36.16173262913155px;animation-delay:-1.1400000000000001s"></i><i style="height:37.42759019382204px;animation-delay:-1.33s"></i><i style="height:22.732734070955004px;animation-delay:-1.52s"></i><i style="height:10.690093810295435px;animation-delay:-1.71s"></i><i style="height:31.31228317296823px;animation-delay:-1.9s"></i><i style="height:38.983685391744864px;animation-delay:-2.09s"></i><i style="height:29.928470882491936px;animation-delay:-2.2800000000000002s"></i><i style="height:8.603575399539332px;animation-delay:-2.47s"></i><i style="height:24.494983647674378px;animation-delay:-2.66s"></i><i style="height:37.99819964027448px;animation-delay:-2.85s"></i><i style="height:35.25985054847233px;animation-delay:-3.04s"></i><i style="height:17.627739448895067px;animation-delay:-3.23s"></i><i style="height:16.21968807290859px;animation-delay:-3.42s"></i><i style="height:34.54483571128401px;animation-delay:-3.61s"></i><i style="height:38.32814842097059px;animation-delay:-3.8s"></i><i style="height:25.707496744031943px;animation-delay:-3.99s"></i><i style="height:7.105291466705949px;animation-delay:-4.18s"></i><i style="height:28.881864709630616px;animation-delay:-4.37s"></i><i style="height:38.90389181831871px;animation-delay:-4.5600000000000005s"></i><i style="height:32.23857623605339px;animation-delay:-4.75s"></i><i style="height:12.16655624060651px;animation-delay:-4.94s"></i><i style="height:21.43281042471073px;animation-delay:-5.13s"></i><i style="height:36.944021889377666px;animation-delay:-5.32s"></i><i style="height:36.73252980567665px;animation-delay:-5.51s"></i><i style="height:20.902429623653802px;animation-delay:-5.7s"></i><i style="height:12.754774720059947px;animation-delay:-5.89s"></i><i style="height:32.595113910409125px;animation-delay:-6.08s"></i><i style="height:38.85326245177551px;animation-delay:-6.2700000000000005s"></i><i style="height:28.448987848129082px;animation-delay:-6.46s"></i><i style="height:6.503227149771028px;animation-delay:-6.65s"></i><i style="height:26.182415174124202px;animation-delay:-6.84s"></i><i style="height:38.442168254187145px;animation-delay:-7.03s"></i><i style="height:34.24183689979537px;animation-delay:-7.22s"></i><i style="height:15.648805265602777px;animation-delay:-7.41s"></i><i style="height:18.1855203081938px;animation-delay:-7.6s"></i><i style="height:35.52999223567625px;animation-delay:-7.79s"></i><i style="height:37.84773963492601px;animation-delay:-7.98s"></i></div>
-<div aria-live="polite"><small id="station"></small><h2 id="song"></h2><p id="poem"></p></div>
-<button onclick="selectStation(current-1)">← Previous</button><button id="next" onclick="selectStation(current+1)">Next poem →</button><br>
-<button id="voice" hidden>Read aloud</button></div><section id="cv"><div><small>01 / Jagdish Sah · Nepal</small><h2>Husband,<br><em>in practice.</em></h2><p>Availability &nbsp;·&nbsp; Even when we disagree.<br>Expected salary &nbsp;·&nbsp; One side of the blanket.</p><button onclick="window.print()">Print or save my CV ↓</button></div>
-<div><article><h3>Special skill</h3><p>Finding you in a crowd by waiting for someone to tell a joke. I could pick out your laugh through three walls and a wedding band.</p></article>
-<article><h3>Where I need practice</h3><p>Sometimes I’m halfway through solving something you haven’t finished telling me. I’m learning to put the clever answer down and ask, “What happened next?”</p></article>
-<article><h3>Five-year plan</h3><p>Learn to pinch the perfect tail on a yomari. Until then, you get the beautiful ones. I’ll eat the ones that leaked all their chaku into the steamer.</p></article></div></section>
-<section id="works"><div><small>02 / Selected projects</small><h2>Things I made<br><em>instead of</em><br>saying it.</h2><p>Before there was a radio, I tried growing a rose in a place where it never rains.</p></div><div>
-<a class="work" href="https://rose.jagdishsah.com.np/" target="_blank" rel="noopener noreferrer"><h3><span>↗</span>Living Rose Garden</h3><p>A flower you can come back to long after the vase has been put away.</p></a><a class="work" href="https://askher.jagdishsah.com.np/" target="_blank" rel="noopener noreferrer"><h3><span>↗</span>Merge Conflict Over Coffee</h3><p>My elaborate attempt to ask a very simple question. Are you free this evening?</p></a><a class="work" href="https://moon.jagdishsah.com.np/" target="_blank" rel="noopener noreferrer"><h3><span>↗</span>The Moon — The Lit Side</h3><p>Six movements for the distance between what I feel and what reaches you.</p></a><a class="work" href="https://poems.myzara.us.ci/" target="_blank" rel="noopener noreferrer"><h3><span>↗</span>Verses of Starlight & Silicon</h3><p>The things that get brave enough to come out after midnight.</p></a>
-</div></section>
-<details id="letter"><summary>One last broadcast · Open at eighty ♥</summary>
-<p>My love,</p><p>Years from now, when the drums<br>turn the corner of our lane,<br>I hope you still leave your tea<br>halfway to your lips.</p><p>I hope you take the stairs two at a time.<br>I’ll come up slowly behind you,<br>carrying both cups.</p><p>And if you ask what I saw<br>from the rooftop that evening,<br>I’ll have to ask you<br>which way the procession went.</p><p lang="ne">तिमी तल हेर्दै थियौ।<br>म तिमीलाई।</p>Yours, Jagdish</details></main>
-<footer>Jagdish Sah <a href="#">Back to the radio ↑</a></footer>
-<dialog><small>Off air · The original transmission</small><p lang="ne">जून त बहाना थियो।<br>मलाई त तिमीसँग अझै केही बेर<br>छतमा बस्न मन थियो।</p>The moon was an excuse.<br>I wanted a little longer on the rooftop with you.<form method="dialog"><button>Keep it between us ♥</button></form></dialog>
-<script>
-const poems=[["The wrong question","“Isn’t the moon beautiful?”\nI ask, for the third time this week.\n\nSomewhere above Pokhara\na very tired moon\nputs down her silver bucket,\nsits on the edge of a cloud\nand says,\n“Jagdish. Ask her yourself.”"],["One stop further","Suppose we meet on a crowded bus.\nYour sleeve catches on my watch.\n\nFor once in its small, obedient life\nthe second hand has a choice.\n\nI miss my stop\ntrying to free a single thread\nas slowly, as honestly,\nas a dishonest man can."],["The far side","I used to think intimacy meant\na passport to the far side of you.\n\nNow I picture a room\nwhere you can shut the door,\nsing badly, change your mind,\nbe nobody’s wife for an hour.\n\nOutside, I am teaching the hinges\nhow to keep a secret."],["Static","Some nights my pride gets excellent reception.\nI hear the smallest injury in stereo\nand miss your whole sentence.\n\nLet me start again.\n\nI heard you say you were lonely.\nI started listing all the times I was there.\n\nHow lonely that must have been."],["Without the moon","I love you.\n\nThere. That took me four poems.\n\nI want to kiss you in the kitchen\nand feel you start to laugh\nbecause even now, with your hands in my hair,\nI’m reaching past you\nto turn the gas down.\n\nI want the years it takes\nto get good at doing both."]];
-const get=id=>document.getElementById(id);
-let current=0;
-const speech=window.speechSynthesis;
-function stopVoice(){if(speech)speech.cancel();get('voice').textContent='Read aloud'}
-function selectStation(n,jump=false){
- stopVoice();
- current=(n+5)%5;
- const [title,words]=poems[current];
- const freq=document.querySelectorAll('.freq b')[current].textContent;
- get('station').textContent=freq+' FM  /  Poem 0'+(current+1)+' of 05';
- get('song').textContent=title;
- get('poem').textContent=words;
- get('caption').textContent=freq+' FM · '+title+' — Slide the tuner or press I–V';
- get('needle').style.left=(10+20*current)+'%';
- get('tune').value=current;
- get('tune').setAttribute('aria-valuetext',title);
- document.querySelector('.dial').style.setProperty('--turn',(current*60-120)+'deg');
- document.querySelectorAll('.keys button').forEach((b,i)=>{b.setAttribute('aria-pressed',i===current);b.setAttribute('aria-label',poems[i][0])});
- get('next').textContent=current===4?'Replay ↻':'Next poem →';
- if(jump)get('broadcast').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
-}
-get('tune').oninput=e=>selectStation(+e.target.value);
-if(speech&&window.SpeechSynthesisUtterance){
- const btn=get('voice');btn.hidden=false;
- btn.onclick=()=>{
- if(speech.speaking){stopVoice();return}
- const u=new SpeechSynthesisUtterance(poems[current][1]);u.lang='en-US';u.rate=.86;
- u.onend=()=>btn.textContent='Read aloud';
- u.onerror=e=>btn.textContent=e.error==='canceled'?'Read aloud':'Retry narration';
- btn.textContent='Stop reading';speech.speak(u)
- };
- window.addEventListener('pagehide',stopVoice)
-}
-function clock(){get('clock').textContent=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kathmandu'})+' NPT'}
-clock();setInterval(clock,15000);selectStation(0);
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hold the other end · Jagdish Sah</title>
+<link rel="icon" href="assets/kite.svg">
+<link rel="stylesheet" href="assets/book.css">
 
-function openMoon(){document.querySelector('dialog').showModal()}
-const letter=document.querySelector('details');
-document.querySelector('a[href="#letter"]').onclick=()=>letter.open=true;
-let wasOpen;
-window.onbeforeprint=()=>{wasOpen=letter.open;letter.open=true};
-window.onafterprint=()=>letter.open=wasOpen;
-</script></html>
+
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="assets/kite.svg" alt=""> Jagdish Sah</a>
+<nav aria-label="Main"><a href="index.html#chapters">Contents</a>
+<a href="poetry.html">Poems</a>
+<a href="radio.html">Radio</a>
+<a href="letters.html">Letters</a>
+<a href="cv.html">Love CV</a></nav></header>
+<main>
+
+<section class="hero">
+<div><small>Jagdish Sah &nbsp; / &nbsp; Pokhara, Nepal</small>
+<h1>Hold the<br><em>other end.</em></h1>
+<p>My love, if I were any good at saying this out loud, you’d have a very short letter.</p>
+<p>Instead, I’ve tied eight pieces of my heart to a kite. Here’s your end of the string.</p>
+<div class="row"><a class="cta" href="about.html">Follow the thread &nbsp; →</a><a href="#chapters" class="label">All chapters ↓</a></div></div>
+<a href="garden.html" aria-label="Follow the red kite to the night garden"><img class="art" width="840" height="840" style="height:auto" src="assets/valley.svg" alt="A red kite over the tiled roofs of a valley under a harvest moon"></a>
+</section>
+<section id="chapters"><small>Contents &nbsp; / &nbsp; 01 — 08</small><h2>Where shall we <em>go?</em></h2>
+<div class="index"><a class="entry" href="about.html"><small>01</small><div><h3>The boy on the roof</h3><p>A self-portrait in three small admissions.</p></div><b>↗</b></a>
+<a class="entry" href="poetry.html"><small>02</small><div><h3>The lost & found</h3><p>Poems for things we left behind.</p></div><b>↗</b></a>
+<a class="entry" href="radio.html"><small>03</small><div><h3>Radio दुई</h3><p>Five frequencies for one listener.</p></div><b>↗</b></a>
+<a class="entry" href="letters.html"><small>04</small><div><h3>Open when…</h3><p>Letters for the days I can’t predict.</p></div><b>↗</b></a>
+<a class="entry" href="projects.html"><small>05</small><div><h3>Made by hand</h3><p>A garden, a moon, a coffee and a book.</p></div><b>↗</b></a>
+<a class="entry" href="garden.html"><small>06</small><div><h3>The night garden</h3><p>Wake the flowers. They know a secret.</p></div><b>↗</b></a>
+<a class="entry" href="future.html"><small>07</small><div><h3>Borrowed years</h3><p>Turn time forward, then bring us home.</p></div><b>↗</b></a>
+<a class="entry" href="cv.html"><small>08</small><div><h3>My application</h3><p>For the seat beside you. A printable love CV.</p></div><b>↗</b></a></div></section>
+
+</main>
+<footer><i>For my wife, with love.</i><a href="index.html#chapters">All chapters ↑</a></footer>
+</body>
+</html>

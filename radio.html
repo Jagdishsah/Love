@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Radio दुई · Jagdish Sah</title>
+<link rel="icon" href="assets/kite.svg">
+<link rel="stylesheet" href="assets/book.css">
+<link rel="stylesheet" href="assets/radio.css">
+<script src="assets/radio.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="assets/kite.svg" alt=""> Jagdish Sah</a>
+<nav aria-label="Main"><a href="index.html#chapters">Contents</a>
+<a href="poetry.html">Poems</a>
+<a href="radio.html" aria-current="page">Radio</a>
+<a href="letters.html">Letters</a>
+<a href="cv.html">Love CV</a></nav></header>
+<main>
+<div class="intro"><small>03 / 08 &nbsp; · &nbsp; Hold the other end</small><h1>Radio दुई</h1></div>
+<div class="split" style="padding-top:0"><div><div id="studio"><small id="air"><span>On air · Jagdish Sah</span><time id="clock">Nepal</time></small>
+<div class="case"><div class="face"><div class="scale"><div class="freq"><b>88.1</b><b>92.4</b><b>96.7</b><b>101.0</b><b>105.3</b></div><div id="needle"></div><input id="tune" type="range" min="0" max="4" value="0" aria-label="Choose a poem"></div>
+<div class="controls"><div class="grill"></div><button class="dial" aria-label="Tune to next poem" onclick="selectStation(current+1,true)"></button></div>
+<div class="keys"><button onclick="selectStation(0,true)">I</button><button onclick="selectStation(1,true)">II</button><button onclick="selectStation(2,true)">III</button><button onclick="selectStation(3,true)">IV</button><button onclick="selectStation(4,true)">V</button></div></div></div>
+<p id="caption">Turn the dial or press a key to read a poem.</p></div></div>
+<div id="broadcast"><div id="signal" aria-hidden="true"><i style="height:5px;animation-delay:-0s"></i><i style="height:27.337544356438826px;animation-delay:-0.19s"></i><i style="height:38.680650093625594px;animation-delay:-0.38s"></i><i style="height:33.44629171022591px;animation-delay:-0.5700000000000001s"></i><i style="height:14.210796802467547px;animation-delay:-0.76s"></i><i style="height:19.558210762869134px;animation-delay:-0.95s"></i><i style="height:36.16173262913155px;animation-delay:-1.1400000000000001s"></i><i style="height:37.42759019382204px;animation-delay:-1.33s"></i><i style="height:22.732734070955004px;animation-delay:-1.52s"></i><i style="height:10.690093810295435px;animation-delay:-1.71s"></i><i style="height:31.31228317296823px;animation-delay:-1.9s"></i><i style="height:38.983685391744864px;animation-delay:-2.09s"></i><i style="height:29.928470882491936px;animation-delay:-2.2800000000000002s"></i><i style="height:8.603575399539332px;animation-delay:-2.47s"></i><i style="height:24.494983647674378px;animation-delay:-2.66s"></i><i style="height:37.99819964027448px;animation-delay:-2.85s"></i><i style="height:35.25985054847233px;animation-delay:-3.04s"></i><i style="height:17.627739448895067px;animation-delay:-3.23s"></i><i style="height:16.21968807290859px;animation-delay:-3.42s"></i><i style="height:34.54483571128401px;animation-delay:-3.61s"></i><i style="height:38.32814842097059px;animation-delay:-3.8s"></i><i style="height:25.707496744031943px;animation-delay:-3.99s"></i><i style="height:7.105291466705949px;animation-delay:-4.18s"></i><i style="height:28.881864709630616px;animation-delay:-4.37s"></i><i style="height:38.90389181831871px;animation-delay:-4.5600000000000005s"></i><i style="height:32.23857623605339px;animation-delay:-4.75s"></i><i style="height:12.16655624060651px;animation-delay:-4.94s"></i><i style="height:21.43281042471073px;animation-delay:-5.13s"></i><i style="height:36.944021889377666px;animation-delay:-5.32s"></i><i style="height:36.73252980567665px;animation-delay:-5.51s"></i><i style="height:20.902429623653802px;animation-delay:-5.7s"></i><i style="height:12.754774720059947px;animation-delay:-5.89s"></i><i style="height:32.595113910409125px;animation-delay:-6.08s"></i><i style="height:38.85326245177551px;animation-delay:-6.2700000000000005s"></i><i style="height:28.448987848129082px;animation-delay:-6.46s"></i><i style="height:6.503227149771028px;animation-delay:-6.65s"></i><i style="height:26.182415174124202px;animation-delay:-6.84s"></i><i style="height:38.442168254187145px;animation-delay:-7.03s"></i><i style="height:34.24183689979537px;animation-delay:-7.22s"></i><i style="height:15.648805265602777px;animation-delay:-7.41s"></i><i style="height:18.1855203081938px;animation-delay:-7.6s"></i><i style="height:35.52999223567625px;animation-delay:-7.79s"></i><i style="height:37.84773963492601px;animation-delay:-7.98s"></i></div>
+<div aria-live="polite"><small id="station"></small><h2 id="song"></h2><p id="poem"></p></div>
+<button onclick="selectStation(current-1)">← Previous</button><button id="next" onclick="selectStation(current+1)">Next poem →</button><br>
+<button id="voice" hidden>Read aloud</button></div></div><noscript>Enable JavaScript to tune the radio.</noscript>
+<div class="page-turn"><a href="poetry.html">← The lost & found</a><a href="letters.html">Open when… →</a></div>
+</main>
+<footer><i>For my wife, with love.</i><a href="index.html#chapters">All chapters ↑</a></footer>
+</body>
+</html>
